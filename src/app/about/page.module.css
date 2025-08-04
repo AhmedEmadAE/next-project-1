@@ -1,0 +1,254 @@
+.container {
+    width: 100vw;
+    min-height: 100vh;
+    padding: 40px 0;
+    background: linear-gradient(135deg, #e0e7ff 0%, #fff 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bigCircle {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: #c7d2fe;
+    border-radius: 50%;
+    top: -120px;
+    right: -120px;
+    z-index: 1;
+}
+
+.square {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200px;
+    opacity: 0.15;
+    z-index: 1;
+}
+
+.form {
+    position: relative;
+    z-index: 2;
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 8px 32px rgba(60, 72, 88, 0.12);
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 900px;
+    width: 100%;
+    padding: 0;
+    overflow: hidden;
+}
+
+.contactInfo {
+    flex: 1 1 320px;
+    background: #6366f1;
+    color: #fff;
+    padding: 48px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.title {
+    font-size: 1.7rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.text {
+    font-size: 1.1rem;
+    margin-bottom: 32px;
+    line-height: 1.7;
+}
+
+.info {
+    margin-bottom: 24px;
+}
+
+.information {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+    font-size: 1rem;
+}
+
+.information i {
+    font-size: 1.2rem;
+    color: #c7d2fe;
+    min-width: 22px;
+}
+
+.socialMedia {
+    margin-top: 18px;
+}
+
+.socialIcons {
+    display: flex;
+    gap: 16px;
+    margin-top: 8px;
+}
+
+.socialIcons a {
+    color: #fff;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+
+.socialIcons a:hover {
+    color: #a5b4fc;
+}
+
+.contactForm {
+    flex: 2 1 400px;
+    position: relative;
+    padding: 48px 32px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    background: #e0e7ff;
+    z-index: 0;
+}
+
+.one {
+    width: 80px;
+    height: 80px;
+    top: -40px;
+    right: -40px;
+}
+
+.two {
+    width: 120px;
+    height: 120px;
+    bottom: -60px;
+    left: -60px;
+}
+
+.contactForm form {
+    position: relative;
+    z-index: 1;
+}
+
+.inputContainer {
+    position: relative;
+    margin-bottom: 24px;
+    width: 100%;
+}
+
+.input {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1.5px solid #c7d2fe;
+    border-radius: 8px;
+    background: #f3f4f6;
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s, background 0.2s;
+    direction: rtl;
+}
+
+.input:focus {
+    border-color: #6366f1;
+    background: #fff;
+}
+
+.inputContainer label {
+    position: absolute;
+    right: 18px;
+    top: 16px;
+    color: #6366f1;
+    font-size: 1rem;
+    pointer-events: none;
+    transition: 0.2s;
+    background: transparent;
+}
+
+.inputContainer span {
+    position: absolute;
+    right: 18px;
+    top: 44px;
+    font-size: 0.85rem;
+    color: #a5b4fc;
+    pointer-events: none;
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.inputContainer.textarea label {
+    top: 18px;
+}
+
+.inputContainer.textarea span {
+    top: 60px;
+}
+
+.focus label,
+.input:not(:placeholder-shown)+label {
+    top: -12px;
+    right: 12px;
+    font-size: 0.85rem;
+    color: #6366f1;
+    background: #fff;
+    padding: 0 4px;
+}
+
+.focus span,
+.input:not(:placeholder-shown)+label+span {
+    opacity: 1;
+}
+
+.inputContainer.textarea .input {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.btn {
+    width: 100%;
+    padding: 14px 0;
+    background: #6366f1;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+    margin-top: 8px;
+}
+
+.btn:hover {
+    background: #4f46e5;
+}
+
+@media (max-width: 900px) {
+    .form {
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .contactInfo,
+    .contactForm {
+        border-radius: 0;
+        padding: 32px 16px;
+    }
+
+    .contactInfo {
+        border-radius: 24px 24px 0 0;
+    }
+
+    .contactForm {
+        border-radius: 0 0 24px 24px;
+    }
+}
